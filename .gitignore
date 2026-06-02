@@ -1,0 +1,19 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Never commit audio, models, secrets, or logs to these notes
+*.wav
+*.mp3
+*.bin
+*.mlmodelc/
+.env
+*.log
+
+# Python (if anyone adds helper scripts / a venv)
+.venv/
+__pycache__/
+*.pyc
